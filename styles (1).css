@@ -1,0 +1,517 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #2d5a4a 0%, #1a3d32 100%);
+    color: white;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: relative;
+    z-index: 10;
+}
+
+.navbar.light {
+    background: #f5f3f0;
+    color: #333;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.diamond {
+    color: #ff6b35;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff6b35;
+}
+.anchor{
+    color: aliceblue;
+}
+.cta-btn {
+    background: #ff6b35;
+    color: white !important;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+
+.cta-btn:hover {
+    background: #e55a2b;
+}
+
+.hero-content {
+    display: flex;
+    padding: 2rem;
+    min-height: 70vh;
+    align-items: center;
+    position: relative;
+}
+
+.hero-left {
+    flex: 1;
+    position: relative;
+}
+
+.portfolio-text {
+    font-size: clamp(3rem, 8vw, 8rem);
+    font-weight: bold;
+    line-height: 0.9;
+    margin: 2rem 0;
+    color: #d4b896;
+}
+
+.hero-info {
+    background: rgba(255, 107, 53, 0.9);
+    padding: 1.5rem;
+    border-radius: 10px;
+    max-width: 400px;
+    margin-top: 2rem;
+}
+
+.hero-right {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-silhouette {
+    width: 300px;
+    height: 400px;
+    background: #ff6b35;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.profile-silhouette img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.social-links {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.social-item {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.label {
+    font-weight: bold;
+    color: #ff6b35;
+}
+
+.decorative-text {
+    position: absolute;
+    right: -50px;
+    bottom: 20%;
+    font-size: 3rem;
+    font-weight: bold;
+    color: rgba(212, 184, 150, 0.3);
+    line-height: 0.8;
+    z-index: 1;
+}
+
+.sparkle {
+    position: absolute;
+    font-size: 2rem;
+    animation: twinkle 2s infinite;
+}
+
+.sparkle-1 {
+    top: 20%;
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.sparkle-2 {
+    top: 60%;
+    left: 5%;
+    animation-delay: 1s;
+}
+
+.sparkle-3 {
+    bottom: 30%;
+    right: 20%;
+    animation-delay: 0.5s;
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.2); }
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.scroll-btn {
+    background: #ff6b35;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.scroll-btn:hover {
+    transform: translateY(-5px);
+}
+
+/* About Section */
+.about-section {
+    background: #f5f3f0;
+    min-height: 100vh;
+    color: #333;
+}
+
+.about-content {
+    display: flex;
+    padding: 2rem;
+    gap: 3rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.about-left {
+    flex: 1.5;
+}
+
+.about-right {
+    flex: 1;
+    position: relative;
+}
+
+#about-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: #2d5a4a;
+}
+
+.about-description {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+}
+
+.linkedin-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #ff6b35;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-bottom: 3rem;
+    transition: background 0.3s;
+}
+
+.linkedin-btn:hover {
+    background: #e55a2b;
+}
+
+.education, .experience, .activities {
+    margin-bottom: 3rem;
+}
+
+.education h3, .experience h3, .activities h3 {
+    font-size: 2rem;
+    color: #2d5a4a;
+    margin-bottom: 1.5rem;
+}
+
+.timeline-item, .activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.timeline-content {
+    flex: 1;
+}
+
+.year {
+    font-weight: bold;
+    color: #ff6b35;
+    font-size: 1.1rem;
+}
+
+.timeline-content h4 {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    color: #2d5a4a;
+}
+
+.experience {
+    background: #ff6b35;
+    padding: 2rem;
+    border-radius: 20px;
+    color: white;
+}
+
+.experience h3 {
+    color: white;
+}
+
+.exp-item {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    align-items: flex-start;
+}
+
+.exp-year {
+    font-weight: bold;
+    font-size: 1.2rem;
+    min-width: 60px;
+}
+
+.exp-content h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2rem;
+}
+
+.tag {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+}
+
+.tag.orange {
+    background: #ff6b35;
+    color: white;
+}
+
+.tag.dark {
+    background: #2d5a4a;
+    color: white;
+}
+
+.profile-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.profile-image {
+    width: 250px;
+    height: 300px;
+    background: #2d5a4a;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 0 auto 1rem;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-tags {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.contact-info h3 {
+    color: #2d5a4a;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.resume-text {
+    position: absolute;
+    right: -100px;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+    font-size: 4rem;
+    font-weight: bold;
+    color: rgba(45, 90, 74, 0.1);
+    z-index: 1;
+}
+
+.technical-skills {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.technical-skills h3 {
+    color: #2d5a4a;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.skills-section {
+    margin-bottom: 1.5rem;
+}
+
+.skills-section h4 {
+    color: #2d5a4a;
+    margin-bottom: 0.8rem;
+}
+
+.software-icons {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.icon {
+    background: #2d5a4a;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    min-width: 40px;
+    text-align: center;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.languages, .hobbies {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.languages h3, .hobbies h3 {
+    color: #2d5a4a;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.lang-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.lang {
+    font-weight: bold;
+}
+
+.level {
+    color: #666;
+}
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.hobby-item {
+    text-align: center;
+}
+
+.hobby-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-content, .about-content {
+        flex-direction: column;
+    }
+    
+    .nav-links {
+        gap: 1rem;
+    }
+    
+    .portfolio-text {
+        font-size: 3rem;
+    }
+    
+    .decorative-text, .resume-text {
+        display: none;
+    }
+    
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .exp-item {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
